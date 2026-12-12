@@ -1,0 +1,6 @@
+{
+  "name": "FolioBrief",
+  "description": "Private, version-aware document intelligence and grounded RAG workspace with page-level citations and table-preserving PDF parsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
